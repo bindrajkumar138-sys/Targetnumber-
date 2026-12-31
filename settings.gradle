@@ -1,0 +1,2 @@
+rootProject.name = "TargetNumber"
+include ':app'
